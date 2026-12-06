@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Rainy Study — a point &amp; click mystery</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #10141f; height: 100%; }
+  body { display: flex; align-items: center; justify-content: center; min-height: 100vh;
+         font-family: Georgia, "Times New Roman", serif; }
+  #frame { width: min(1280px, 100vw); }
+  canvas { display: block; width: 100%; height: auto; border-radius: 10px;
+           box-shadow: 0 24px 70px rgba(0,0,0,.65), 0 0 0 1px rgba(255,214,150,.18);
+           cursor: crosshair; background: #1b2233; }
+  #hint { color: #93a3bd; text-align: center; font-size: 14px; padding: 10px 8px 16px; }
+  #hint b { color: #e8cf9f; font-weight: 600; }
+</style>
+</head>
+<body>
+<div id="frame">
+  <canvas id="stage" width="1280" height="720" aria-label="The Rainy Study game canvas"></canvas>
+  <div id="hint">Click a glowing hotspot to investigate &middot; click two inventory items to combine them
+    &middot; <b>1–4</b> hotspots &middot; <b>H</b> help &middot; <b>M</b> rain sound</div>
+</div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
